@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ivanych28 — developer portfolio</title>
+<style>
+body{background:#0f1420;color:#e6e9ef;font-family:system-ui,sans-serif;max-width:860px;margin:0 auto;padding:40px 20px;line-height:1.6}
+h1{color:#4fc3f7;margin-bottom:2px}.sub{color:#9aa4b2;margin-top:0}
+section{background:#161d2e;border-radius:10px;padding:18px 22px;margin:18px 0}
+h2{color:#81c784;font-size:1.15em;margin-top:0}
+code,pre{background:#0b1020;border-radius:6px;padding:2px 6px;font-size:.9em}
+pre{padding:14px;overflow-x:auto}
+a{color:#4fc3f7}ul{padding-left:20px}
+.tags span{display:inline-block;background:#0b1020;border-radius:12px;padding:3px 10px;margin:3px 4px 3px 0;font-size:.85em}
+footer{color:#6b7688;font-size:.85em;margin-top:30px}
+</style>
+</head>
+<body>
+<h1>Ivanych28</h1>
+<p class="sub">Self-taught developer · Linux, PHP, Bash, networking</p>
+
+<section>
+<h2>About</h2>
+<p>I build small self-hosted tooling and learn Linux internals by writing it from scratch.
+My focus is server administration, network monitoring and automation. I prefer plain PHP and
+vanilla JavaScript over frameworks, and JSON files over databases when the data is small.</p>
+<div class="tags"><span>PHP 8.3</span><span>Bash</span><span>JavaScript</span><span>Linux</span>
+<span>Nginx</span><span>Docker</span><span>systemd</span><span>conntrack</span><span>Git</span></div>
+</section>
+
+<section>
+<h2>Projects</h2>
+
+<h3>VPN Monitor</h3>
+<p>Self-hosted dashboard that collects system and network metrics from <code>/proc</code>,
+<code>conntrack</code> and the Docker API, stores them in JSON and renders a single dark-themed page.
+Includes per-client traffic accounting and a cron-driven collector.</p>
+<pre>cron ──> collect.php ──> stats.json ──> api ──> index.php (JS)</pre>
+<p><a href="https://github.com/Ivanych28/vpn-monitor">Source code</a></p>
+
+<h3>Server Watchdog</h3>
+<p>Bash + systemd tooling that snapshots server health every minute (load, conntrack usage, memory,
+kernel errors) into a rotating log, so a failure can be analysed post-mortem even when the network
+is down. Includes a one-shot diagnostic dump script.</p>
+<p><a href="https://github.com/Ivanych28/server-watchdog">Source code</a></p>
+</section>
+
+<section>
+<h2>What I am learning now</h2>
+<ul>
+<li>Netfilter internals: connection tracking, NAT, table sizing</li>
+<li>systemd units, socket activation and journal persistence</li>
+<li>TLS and reverse-proxy configuration with Nginx</li>
+</ul>
+</section>
+
+<footer>Contact: syrvachev2008@mail.ru · GitHub: <a href="https://github.com/Ivanych28">Ivanych28</a></footer>
+</body>
+</html>
